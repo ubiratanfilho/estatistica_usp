@@ -1,0 +1,199 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.0"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "f1ebdcf6b86ecae2e1b0f6a8f78c6cb7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"lista-de-exercicios\">Lista de Exerc\u00edcios</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "f466af922148b677e42293dc593eccac",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"dependencias\">Depend\u00eancias</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "33511f214f15a15a7875a2254b74b649",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"exercicios\">Exerc\u00edcios</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "6771c08c35e2f26aa5c005e92aff4688",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">1 - Um total de 28% dos homens americanos fuma cigarros, 7% fumam charutos e 5% fumam cigarros e charutos.\nQual percentual de homens \u00e9 n\u00e3o fumante?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "7f9dfb868769de0a59e831e009c8be88",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">2 - (O erro de Cardano) Girolamo Cardano afirmava que se algu\u00e9m lan\u00e7ar um dado tr\u00eas vezes, a probabilidade de sair\num dado n\u00famero (como um quatro) \u00e9 igual a 50%. Esse resultado est\u00e1 correto?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "2b35c81cf93cfe0f9fdea7168c0ac760",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">3 - A teoria da confiabilidade estuda sistemas e seus componentes, como por exemplo sistemas mec\u00e2nicos e eletr\u00f4nicos (um autom\u00f3vel ou um computador) e sistemas biol\u00f3gicos, como o corpo humano. O objetivo da teoria \u00e9 estudar as rela\u00e7\u00f5es entre o funcionamento dos componentes e do sistema. A Figura seguir ilustra um sistema composto de dois componentes ligados em s\u00e9rie.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "ae87742d61c957e714ea49427f813edf",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">No caso (a), o sistema da figura funcionar\u00e1 se os componentes 1 e 2 funcionarem simultaneamente:</span>\n<span class=\"paragraph\"><marimo-tex class=\"arithmatex\">||(P(F) = P(A\\_1 \\\\cap A\\_2) = P(A\\_1)P(A\\_2) = p\\_1p\\_2||)</marimo-tex></span>\n<span class=\"paragraph\">Essa \u00e9 a confiabilidade do sistema.\nSe os componentes 1 e 2 estiverem em paralelo, como na Figura (b), ent\u00e3o o sistema funcionar\u00e1 se pelo menos um dos dois componentes funcionar. Ou seja,</span>\n<span class=\"paragraph\"><marimo-tex class=\"arithmatex\">||(P(F) = P(A\\_1 \\\\cup A\\_2) = P(A\\_1) + P(A\\_2) - P(A\\_1 \\\\cap A\\_2) = p\\_1 + p\\_2 - p\\_1p\\_2..||)</marimo-tex></span>\n<span class=\"paragraph\">Na figura a seguir temos um sistema com tr\u00eas componentes funcionando independentemente, com confiabilidades p1, p2 e p3. Obtenha a confiabilidade do sistema.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "c57c926eb2dc64e83cfd820512c5e8a2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">P(F) = P(A1 inter A23)</span>\n<span class=\"paragraph\">P(A23) = P(A2 U A3) = P(A2) + P(A3) - P(A2 inter A3) = p2 + p3 - p2p3</span>\n<span class=\"paragraph\">P(F) = p1 * (p2 + p3 - p2p3)</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "c7f765cbd334462e3ffeb1ba06f3ef0c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">4 - A urna A cont\u00e9m 3 fichas vermelhas e 2 azuis, e a urna B cont\u00e9m 2 vermelhas e 8 azuis. Joga-se uma moeda\n\u201chonesta\u201d. Se a moeda der cara, extrai-se uma ficha da urna A; se der coroa, extrai-se uma ficha da urna B. Uma ficha\nvermelha \u00e9 extra\u00edda. Qual a probabilidade de ter sa\u00eddo cara no lan\u00e7amento?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": "f6526ae635b215102ee1007174ce4362",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">5 - Uma caixa tem 3 moedas: uma n\u00e3o viciada, outra com 2 caras e uma terceira viciada, de modo que a probabilidade\nde ocorrer cara nesta moeda \u00e9 de 1/5. Uma moeda \u00e9 selecionada ao acaso na caixa. Saiu cara. Qual a probabilidade de\nque a 3a moeda tenha sido a selecionada?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "3d8bb64e1c0131c724a042116f68443c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">6 - Um aluno responde a um teste de m\u00faltipla escolha com 4 alternativas com uma s\u00f3 correta. A probabilidade de\nque ele saiba a resposta certa de uma quest\u00e3o \u00e9 de 30%. Se ele n\u00e3o sabe a resposta, existe a possibilidade de acertar \u201cno\nchute\u201d. N\u00e3o existe a possibilidade de ele obter a resposta certa por \u201ccola\u201d. Se ele acertou a quest\u00e3o, qual a probabilidade\nde ele realmente saber a resposta?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "699c8cebce91b05bde666ba355716c1b",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "265dd3da1932b5a3c7698e35aa6554b5",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "bd2064c70424b686d9a96c8312b5ca3c",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "6748595363c1e32a8c3f1e03381c16d8",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "76ad45ede07041e54b1790425858dbf9",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": "690f5630e507524916e657d5bbc31dbd",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": "ff6a98e7e5003f15450c44a58a9deb9e",
+      "outputs": [],
+      "console": []
+    }
+  ]
+}

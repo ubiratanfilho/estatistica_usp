@@ -1,0 +1,344 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.0"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "9fe18dd8ee2a92ff158c0f3ee60cc269",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"exercicios-2-modelos-discretos\">Exerc\u00edcios 2 - Modelos Discretos</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ooyt",
+      "code_hash": "f466af922148b677e42293dc593eccac",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"dependencias\">Depend\u00eancias</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "mOhB",
+      "code_hash": "193aa21456720f21ecc6a2a82b190eeb",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "OPbA",
+      "code_hash": "0a1cd8a7759320e80b1028b7988e73e4",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"metodos\">M\u00e9todos</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "FfQn",
+      "code_hash": "a0af6affdaeb8ce725aa3516dac75b83",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RzZs",
+      "code_hash": "33511f214f15a15a7875a2254b74b649",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"exercicios\">Exerc\u00edcios</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lJta",
+      "code_hash": "528ed6ac2bcec9f1774a21e0f8124b65",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">1 - Uma urna tem 20 bolas pretas e 30 brancas. Retiram-se 25\nbolas com reposi\u00e7\u00e3o. Qual a probabilidade de que:</span>\n<span class=\"paragraph\">a) 2 sejam pretas?</span>\n<span class=\"paragraph\">b) pelo menos 3 sejam pretas?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "gMnG",
+      "code_hash": "e22a2359b1e07c56b3ed332c8e98711d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "a: 0.00037907050706572905\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "FtRu",
+      "code_hash": "ffea2671f29b0b643e78c18935a51f9e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "b: 0.9995707026507481\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "egBD",
+      "code_hash": "608641aa4c4df7951b6b90b75d3e01aa",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">2 - A probabilidade de um arqueiro acertar um alvo com uma \u00b4unica\nflecha \u00b4e de 0,20. Lan\u00b8ca 30 flechas no alvo. Qual a probabilidade\nde que:</span>\n<span class=\"paragraph\">a) exatamente 4 acertem o alvo?</span>\n<span class=\"paragraph\">b) pelo menos 3 acertem o alvo?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "LVYB",
+      "code_hash": "d2df75d428d53d6ca6c910e0a3416352",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "a: 0.13252244834615587\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "SgfZ",
+      "code_hash": "3a089f08912815bcefd80bd7768f82b0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">3 - Ao escrever sua tese de doutorado, um aluno cometeu diversos\nerros tipogr\u00b4aficos. Ele verificou que, em m\u00b4edia, h\u00b4a \u03bb = 0, 5 erros\npor p\u00b4agina, ou seja, um erro a cada duas p\u00b4aginas. Assumindo que\na distribui\u00b8c\u02dcao dos erros segue o modelo de Poisson, calcule a\nprobabilidade de que h\u00b4a, pelo menos, um erro em uma p\u00b4agina\nqualquer dessa tese</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "kCfT",
+      "code_hash": "48ab40e21be95f5d9c3cf5d1979e1bd0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "0.3934693402873666\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "fVui",
+      "code_hash": "582c803dbc00e0b0401bfb5eb512c1eb",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">4 - Numa estrada h\u00b4a 2 acidentes para cada 100 km. Qual a\nprobabilidade de que em:</span>\n<span class=\"paragraph\">a) 250 km ocorram pelo menos 3 acidentes?</span>\n<span class=\"paragraph\">b) 300 km ocorram 5 acidentes?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qmju",
+      "code_hash": "91bc5a0a66af9117d24bc0f4a068575d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "0.8753479805169189\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "VYZi",
+      "code_hash": "2b270963e32cdf412444aedafe8b6e94",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "0.16062314104798003\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "ENYm",
+      "code_hash": "71e0556037f4deef47533d2d1a1b5b54",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">5 - Numa urna h\u00b4a 40 bolas brancas e 60 pretas. Retiram-se 20\nbolas. Qual a probabilidade de que ocorram no m\u00b4\u0131nimo 2 bolas\nbrancas, considerando as extra\u00b8c\u02dcoes:</span>\n<span class=\"paragraph\">a) sem reposi\u00b8c\u02dcao;</span>\n<span class=\"paragraph\">b) com reposi\u00b8c\u02dcao.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "WmJi",
+      "code_hash": "e4919385949dc03d01d1d4cbf15cfca5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "a: 0.9998395772384521\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "fMma",
+      "code_hash": "de6c58685ebda71a4b7ebe37774e6b2a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "a: 0.999475950623591\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "zuyc",
+      "code_hash": "468aefdc4a26bfd2cfb468f6979ab315",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">6 - Suponha que temos uma urna com 36 bolas, sendo 27 bolas\nbrancas e 9 pretas. Bolas s\u02dcao retiradas at\u00b4e que uma bola preta\napare\u00b8ca. Qual \u00b4e a probabilidade de que precisaremos de mais de\nseis retiradas para sortear a primeira bola preta?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "yMTr",
+      "code_hash": "323b8da8a5c9488d92cfec2016ff0b3d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "4.312575470070726e-05\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    }
+  ]
+}
