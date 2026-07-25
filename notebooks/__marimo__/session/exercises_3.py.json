@@ -1,0 +1,232 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.0"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "KRCl",
+      "code_hash": "cea2f824769a7fcb9317b90cebdd57ec",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"lista-de-exercicios-3-modelos-continuos\">Lista de Exerc\u00edcios 3 - Modelos Cont\u00ednuos</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SLUH",
+      "code_hash": "f466af922148b677e42293dc593eccac",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"dependencias\">Depend\u00eancias</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "mcUy",
+      "code_hash": "020da984d050d8265c0f03911d780dcc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEnB",
+      "code_hash": "33511f214f15a15a7875a2254b74b649",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"exercicios\">Exerc\u00edcios</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "VEnt",
+      "code_hash": "ce3ae76e13b39e26661ecfc2e394898f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">1 - Uma f\u00b4abrica de carros sabe que os motores de sua fabrica\u00b8c\u02dcao\nt\u02c6em dura\u00b8c\u02dcao normal com m\u00b4edia de 150.000 km e desvio padr\u02dcao de\n5.000 km. Qual a probabilidade de que um carro, escolhido ao\nacaso, dos fabricados por essa firma, tenha um motor que dure:</span>\n<span class=\"paragraph\">a) menos de 170.000 km?</span>\n<span class=\"paragraph\">b) entre 140.000 km e 165.000 km?</span>\n<span class=\"paragraph\">c) Se a f\u00b4abrica substitui o motor que apresenta dura\u00b8c\u02dcao inferior `a\ngarantia, qual deve ser esta garantia para que a porcentagem de\nmotores substitu\u00b4\u0131dos seja inferior a 0,2%?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "VDEL",
+      "code_hash": "9156f8adbb335559f1a65bba542c5032",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "1.0000\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "erlC",
+      "code_hash": "b75e4b4bd6dfb30efcb3cd94956b31a9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "0.9758999700201907\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "LDZv",
+      "code_hash": "19c0efe07bb2da75cf0026797d3dde87",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "135609.1913045226\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "wmLa",
+      "code_hash": "cc2a6aafbd4b95edd6580bd5ac895032",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">2 - Uma f\u00b4abrica de tubos de TV determinou que a vida m\u00b4edia dos\ntubos de sua fabrica\u00b8c\u02dcao \u00b4e de 800 horas de uso cont\u00b4\u0131nuo e segue\numa distribui\u00b8c\u02dcao exponencial. Qual a probabilidade de que a\nf\u00b4abrica tenha de substituir um tubo gratuitamente, se oferece uma\ngarantia de 300 horas de uso? Seja X: vida \u00b4util dos tubos de TV.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "JcUj",
+      "code_hash": "b629ced99164e3c11052c2933552d346",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "0.3127107212090278\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "PBos",
+      "code_hash": "b819a83bf9aa2796e1391074a175e8cf",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">4 - A quantidade de \u00b4oleo contida em cada lata fabricada por uma\nind\u00b4ustria tem peso distribu\u00b4\u0131do normalmente, com m\u00b4edia de 990 g e\ndesvio padr\u02dcao de 10 g. Uma lata \u00b4e rejeitada no com\u00b4ercio se tiver\npeso menor que 976 g.</span>\n<span class=\"paragraph\">a) Se observarmos uma sequ\u02c6encia casual destas latas em uma linha\nde produ\u00b8c\u02dcao, qual a probabilidade de que a 10a lata observada seja\na 1a rejeitada?</span>\n<span class=\"paragraph\">b) Nas condi\u00b8c\u02dcoes do item a, qual a probabilidade de que, em 20\nlatas observadas, 3 sejam rejeitadas?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "hlKZ",
+      "code_hash": "3ce89d7a6fcba6b4137486f694746403",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Probabilidade de uma rejeitada: 0.08075665923377107\nProbabilidade de 1a rejeitada na 10a tentativa: 0.037848857660287095\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "MTlS",
+      "code_hash": "3ea560b8c464335f8bafe8bf1eb1a128",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Probabilidade de uma rejeitada: 0.08075665923377107\nProbabilidade de 3 rejeitadas em 20 tentativas: 0.14346906110418123\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    }
+  ]
+}
